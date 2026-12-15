@@ -1,0 +1,36 @@
+#ifndef CAMPUS_BOUNDARY_H
+#define CAMPUS_BOUNDARY_H
+#include "../common/types.h"
+#ifdef __AVR__
+#include <avr/pgmspace.h>
+#define CAMPUS_FLASH PROGMEM
+#else
+#define CAMPUS_FLASH
+#endif
+/* Data © OpenStreetMap contributors; ODbL 1.0. */
+#define CAMPUS_VERTEX_COUNT 22U
+static const GeoPoint campus_vertices[CAMPUS_VERTEX_COUNT] CAMPUS_FLASH = {
+    {-6893657L, 107608555L},
+    {-6893344L, 107609354L},
+    {-6893198L, 107610200L},
+    {-6893080L, 107610290L},
+    {-6892881L, 107610316L},
+    {-6892874L, 107610414L},
+    {-6892910L, 107610569L},
+    {-6893160L, 107610623L},
+    {-6893259L, 107611127L},
+    {-6893551L, 107611956L},
+    {-6892598L, 107611991L},
+    {-6892296L, 107612058L},
+    {-6891981L, 107612253L},
+    {-6888220L, 107612731L},
+    {-6888154L, 107612041L},
+    {-6887429L, 107612046L},
+    {-6887327L, 107611459L},
+    {-6887730L, 107610268L},
+    {-6887888L, 107608453L},
+    {-6888089L, 107608265L},
+    {-6888849L, 107608192L},
+    {-6892394L, 107608176L},
+};
+#endif

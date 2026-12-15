@@ -1,0 +1,32 @@
+{
+  "source": "OpenStreetMap contributors",
+  "license": "ODbL 1.0",
+  "osm_id": "way/177629384",
+  "properties": {
+    "addr:city": "Bandung",
+    "addr:full": "Jalan Ganesa No.10, Lb. Siliwangi, Kecamatan Coblong, Kota Bandung, Jawa Barat 40132",
+    "addr:housenumber": "10-12",
+    "addr:postcode": "40132",
+    "addr:street": "Ganesha",
+    "alt_name": "ITB",
+    "amenity": "university",
+    "area": "yes",
+    "int_name": "Bandung Technology Institute",
+    "name": "Institut Teknologi Bandung",
+    "name:en": "Bandung Institute of Technology",
+    "name:ja": "\u30d0\u30f3\u30c9\u30a5\u30f3\u5de5\u79d1\u5927\u5b66",
+    "old_name": "Technische Hogeschool",
+    "operator": "Kementerian Riset, Teknologi dan Pendidikan Tinggi",
+    "operator:type": "government",
+    "source": "S2City_POI_2022",
+    "wheelchair": "yes",
+    "wikidata": "Q1579397",
+    "wikipedia": "en:Bandung Institute of Technology",
+    "osm_version": 19,
+    "osm_timestamp": "2026-07-24T05:11:05Z"
+  },
+  "original_vertices": 58,
+  "vertices": 22,
+  "tolerance_m": 4.5,
+  "max_original_vertex_to_simplified_edge_m": 4.423434692184888
+}
