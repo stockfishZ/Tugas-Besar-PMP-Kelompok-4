@@ -1,0 +1,5 @@
+Host GCC C11 + -Wall -Wextra -Werror -pedantic + UBSan
+Checks: 43, Failed: 0
+ALL LOGGER & PC TESTS PASSED
+Tests: 31, failures: 0
+PC standalone: compile PASS; test1-3 reports and SVG byte-identical.

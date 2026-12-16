@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<rect width="800" height="600" fill="#f8fafc"/>
+<polygon fill="#dbeafe" fill-opacity="0.45" stroke="#2563eb" stroke-width="2" points="273.60,523.51 326.80,502.56 383.12,492.78 389.11,484.88 390.85,471.56 397.37,471.09 407.69,473.50 411.29,490.24 444.84,496.87 500.03,516.42 502.36,452.61 506.83,432.39 519.81,411.30 551.63,159.51 505.69,155.09 506.03,106.55 466.94,99.72 387.65,126.70 266.81,137.28 254.29,150.74 249.43,201.62 248.37,438.95 "/>
+<polyline fill="none" stroke="#16a34a" stroke-width="2.5" points="413.68,377.76 413.75,377.56 "/>
+<polyline fill="none" stroke="#16a34a" stroke-width="2.5" points="413.95,377.36 "/>
+<polyline fill="none" stroke="#16a34a" stroke-width="2.5" points="414.41,340.61 "/>
+<circle cx="413.68" cy="377.76" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="414.08" cy="377.09" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="413.68" cy="76.49" r="3.5" fill="#a855f7" opacity="0.8"/>
+<circle cx="414.41" cy="376.76" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="414.41" cy="340.61" r="2.5" fill="#64748b" opacity="0.7"/>
+<rect x="12" y="12" width="210" height="126" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<circle cx="28" cy="30" r="4" fill="#2563eb"/><text x="40" y="34" font-size="12" font-family="sans-serif">Geofence Ganesha</text>
+<circle cx="28" cy="48" r="4" fill="#64748b"/><text x="40" y="52" font-size="12" font-family="sans-serif">Raw GPS</text>
+<circle cx="28" cy="66" r="4" fill="#16a34a"/><text x="40" y="70" font-size="12" font-family="sans-serif">Jalur Terfilter</text>
+<circle cx="28" cy="84" r="4" fill="#f59e0b"/><text x="40" y="88" font-size="12" font-family="sans-serif">Warning</text>
+<circle cx="28" cy="102" r="4" fill="#dc2626"/><text x="40" y="106" font-size="12" font-family="sans-serif">Emergency</text>
+<circle cx="28" cy="120" r="4" fill="#a855f7"/><text x="40" y="124" font-size="12" font-family="sans-serif">Jump ditolak</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<rect width="800" height="600" fill="#f8fafc"/>
+<polygon fill="#dbeafe" fill-opacity="0.45" stroke="#2563eb" stroke-width="2" points="266.86,523.19 322.90,501.12 382.22,490.82 388.53,482.50 390.36,468.47 397.23,467.97 408.10,470.51 411.89,488.14 447.23,495.12 505.37,515.71 507.82,448.51 512.52,427.21 526.19,405.00 559.71,139.78 511.33,135.13 511.68,84.00 470.51,76.81 386.99,105.23 259.71,116.37 246.53,130.55 241.41,184.14 240.29,434.13 "/>
+<polyline fill="none" stroke="#16a34a" stroke-width="2.5" points="414.41,369.67 413.99,369.11 414.62,369.74 414.20,369.11 414.83,369.81 414.20,369.39 414.62,369.81 414.27,369.25 414.76,369.81 414.34,369.46 414.83,370.09 414.27,369.46 414.62,369.81 413.99,369.18 414.55,369.74 414.13,369.39 414.69,369.95 414.20,369.46 414.55,369.88 414.27,369.60 "/>
+<circle cx="414.41" cy="369.67" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="412.87" cy="367.70" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="416.23" cy="371.36" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="413.01" cy="367.56" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="416.37" cy="371.51" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="412.73" cy="368.26" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="415.67" cy="370.94" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="413.29" cy="367.91" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="415.95" cy="371.22" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="413.15" cy="368.54" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="416.16" cy="371.65" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="412.94" cy="367.98" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="415.60" cy="370.73" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="412.52" cy="367.63" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="416.02" cy="371.08" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="413.08" cy="368.40" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="416.09" cy="371.43" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="413.01" cy="368.12" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="415.46" cy="371.01" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="413.43" cy="368.83" r="2.5" fill="#64748b" opacity="0.7"/>
+<rect x="12" y="12" width="210" height="126" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<circle cx="28" cy="30" r="4" fill="#2563eb"/><text x="40" y="34" font-size="12" font-family="sans-serif">Geofence Ganesha</text>
+<circle cx="28" cy="48" r="4" fill="#64748b"/><text x="40" y="52" font-size="12" font-family="sans-serif">Raw GPS</text>
+<circle cx="28" cy="66" r="4" fill="#16a34a"/><text x="40" y="70" font-size="12" font-family="sans-serif">Jalur Terfilter</text>
+<circle cx="28" cy="84" r="4" fill="#f59e0b"/><text x="40" y="88" font-size="12" font-family="sans-serif">Warning</text>
+<circle cx="28" cy="102" r="4" fill="#dc2626"/><text x="40" y="106" font-size="12" font-family="sans-serif">Emergency</text>
+<circle cx="28" cy="120" r="4" fill="#a855f7"/><text x="40" y="124" font-size="12" font-family="sans-serif">Jump ditolak</text>
+</svg>

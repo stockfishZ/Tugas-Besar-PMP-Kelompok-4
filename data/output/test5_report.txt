@@ -1,0 +1,23 @@
+=== LAPORAN ANALISIS TRACKER ===
+Total baris       : 4
+Baris CSV rusak (diabaikan): 3
+Valid fix         : 4
+No-fix            : 0
+Jump ditolak      : 0
+Di dalam geofence : 4
+Di luar geofence  : 0
+Baris warning     : 3
+Baris emergency   : 0
+Unknown geofence  : 0
+Alarm saat recovery (baris): 0
+Alarm baru saat inside (event, bukan ground truth): 1
+Alarm inside >=3 sampel (baris): 2
+Event warning/emergency/recovery: 1/0/0
+False warning fisik: N/A (perlu ground truth)
+Gap maksimum (s)  : 1
+RMS: sampel fix && !jump; terhadap centroid masing-masing, bukan error absolut.
+Sebaran RMS raw   : 0.000 m (max 0.000 m)
+Sebaran RMS filt  : 0.000 m (max 0.000 m)
+Latensi warning   : N/A
+Latensi emergency : N/A
+Latensi relatif terhadap awal streak outside valid sebelum transisi baru.

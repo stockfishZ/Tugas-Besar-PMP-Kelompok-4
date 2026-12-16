@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<rect width="800" height="600" fill="#f8fafc"/>
+<polygon fill="#dbeafe" fill-opacity="0.45" stroke="#2563eb" stroke-width="2" points="266.86,523.19 322.90,501.12 382.22,490.82 388.53,482.50 390.36,468.47 397.23,467.97 408.10,470.51 411.89,488.14 447.23,495.12 505.37,515.71 507.82,448.51 512.52,427.21 526.19,405.00 559.71,139.78 511.33,135.13 511.68,84.00 470.51,76.81 386.99,105.23 259.71,116.37 246.53,130.55 241.41,184.14 240.29,434.13 "/>
+<polyline fill="none" stroke="#16a34a" stroke-width="2.5" points="403.26,448.65 403.26,449.71 403.26,451.47 403.26,453.80 403.26,456.48 403.26,459.37 403.26,462.47 403.26,465.72 403.26,469.03 403.26,472.42 403.26,475.80 403.26,479.26 403.26,482.71 403.26,486.24 403.26,489.76 403.26,493.29 403.26,496.82 403.26,500.34 403.26,503.87 403.26,507.39 403.26,509.65 403.26,509.93 403.26,508.94 403.26,506.97 403.26,504.29 403.26,501.19 403.26,497.73 403.26,494.07 403.26,490.19 403.26,486.24 403.26,482.22 403.26,478.13 403.26,473.97 403.26,469.81 403.26,465.58 403.26,461.35 403.26,457.11 403.26,452.88 403.26,448.65 403.26,444.42 403.26,440.19 403.26,435.96 "/>
+<circle cx="403.26" cy="448.65" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="452.18" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="455.70" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="459.23" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="462.76" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="466.28" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="469.81" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="473.33" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="476.86" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="480.39" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="483.91" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="487.44" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="479.26" r="4" fill="#f59e0b"/>
+<circle cx="403.26" cy="490.96" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="482.71" r="4" fill="#f59e0b"/>
+<circle cx="403.26" cy="494.49" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="486.24" r="4" fill="#f59e0b"/>
+<circle cx="403.26" cy="498.01" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="489.76" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="501.54" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="493.29" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="505.07" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="496.82" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="508.59" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="500.34" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="512.12" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="503.87" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="515.64" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="507.39" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="514.94" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="509.65" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="510.71" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="509.93" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="506.48" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="508.94" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="502.25" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="506.97" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="498.01" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="504.29" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="493.78" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="501.19" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="489.55" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="497.73" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="485.32" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="494.07" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="481.09" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="490.19" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="476.86" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="486.24" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="472.63" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="482.22" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="468.40" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="478.13" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="464.17" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="473.97" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="459.93" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="469.81" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="455.70" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="465.58" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="451.47" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="461.35" r="4.5" fill="#dc2626"/>
+<circle cx="403.26" cy="447.24" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="443.01" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="438.78" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="434.55" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="430.32" r="2.5" fill="#64748b" opacity="0.7"/>
+<circle cx="403.26" cy="426.09" r="2.5" fill="#64748b" opacity="0.7"/>
+<rect x="12" y="12" width="210" height="126" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<circle cx="28" cy="30" r="4" fill="#2563eb"/><text x="40" y="34" font-size="12" font-family="sans-serif">Geofence Ganesha</text>
+<circle cx="28" cy="48" r="4" fill="#64748b"/><text x="40" y="52" font-size="12" font-family="sans-serif">Raw GPS</text>
+<circle cx="28" cy="66" r="4" fill="#16a34a"/><text x="40" y="70" font-size="12" font-family="sans-serif">Jalur Terfilter</text>
+<circle cx="28" cy="84" r="4" fill="#f59e0b"/><text x="40" y="88" font-size="12" font-family="sans-serif">Warning</text>
+<circle cx="28" cy="102" r="4" fill="#dc2626"/><text x="40" y="106" font-size="12" font-family="sans-serif">Emergency</text>
+<circle cx="28" cy="120" r="4" fill="#a855f7"/><text x="40" y="124" font-size="12" font-family="sans-serif">Jump ditolak</text>
+</svg>
